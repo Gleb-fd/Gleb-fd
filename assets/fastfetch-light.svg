@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="398" viewBox="0 0 840 398" role="img" aria-labelledby="title">
+  <title id="title">Gleb Bakulev — Letovo School · fastfetch</title>
+  <style>
+    text {font-family:'JetBrains Mono',ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace;font-size:19px;font-variant-ligatures:none}
+    .bold {font-weight:700}
+    .award {fill:#925500;font-weight:700}
+    .small {font-size:15px}
+    .art text {font-family:'Liberation Mono',Consolas,'Courier New',monospace;font-size:16.667px}
+  </style>
+  <rect x=".5" y=".5" width="839" height="397" rx="13" fill="#f8faff" stroke="#c7d3e7"/>
+  <path d="M1 43V13Q1 1 13 1H827Q839 1 839 13V43Z" fill="#eaf0f9"/>
+  <path d="M1 43H839" stroke="#c7d3e7"/>
+  <circle cx="24" cy="22" r="6" fill="#ff675f"/><circle cx="44" cy="22" r="6" fill="#f6bd4a"/><circle cx="64" cy="22" r="6" fill="#4dcd80"/>
+  <text x="420" y="27" text-anchor="middle" class="small" fill="#536483"><tspan fill="#2059b7">~</tspan> <tspan fill="#187257">❯</tspan> fastfetch</text>
+
+  <defs>
+    <pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path fill="#52739f" d="M0 0h1v1H0zM2 2h1v1H2z"/>
+    </pattern>
+    <pattern id="weave" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path fill="#ac6900" d="M0 0h2v2H0zM2 2h2v2H2z"/>
+    </pattern>
+  </defs>
+  <g class="art" stroke-width="1.5" fill="none">
+    <path stroke="#1c448c" d="M173 43v61h74V43M176 43v58h68V43"/>
+    <path fill="url(#weave)" d="M180 43h60v52h-60z"/>
+    <path fill="#ac6900" d="M190 43h40v52h-40z" opacity=".55"/>
+    <path fill="#ac6900" d="M200 43h20v52h-20z"/>
+    <path stroke="#52739f" d="M25 188l25-51h145m30 0h145l25 51M195 154h-25q-5 0-5 5v7q0 5 5 5h80q5 0 5-5v-7q0-5-5-5h-25"/>
+    <g stroke="#3d5a85">
+      <path d="M205 103v17m10-17v17M195 171v-46q0-5 5-5h20q5 0 5 5v46z"/>
+      <circle cx="125" cy="154" r="3.5"/>
+      <circle cx="295" cy="154" r="3.5"/>
+    </g>
+    <path stroke="#2059b7" d="M25 188h370v170H25zM345 188v170"/>
+    <path fill="#0f687a" fill-rule="evenodd" d="M50 210h10v5h10v-5h10v39H50zM55 221v17h20v-17z"/>
+    <text x="100" y="227" fill="#0f687a">ШКОЛА ЛЕТОВО</text>
+    <g class="bold" fill="#202b43">
+      <text x="50" y="278">GLEB</text>
+      <text x="50" y="295">BAKULEV</text>
+    </g>
+    <path fill="#ac6900" d="M50 315h70v9H50z"/>
+    <rect x="235" y="239" width="80" height="68" stroke="#0f687a"/>
+    <path fill="url(#dots)" fill-rule="evenodd" d="M240 248h70v50h-70zM255 264v18h40v-18z"/>
+    <path stroke="#ac6900" stroke-width="2" d="M265 269l8 4-8 4m11 2h10"/>
+    <path fill="url(#dots)" d="M360 213h20v51h-20z"/>
+    <g fill="#2059b7">
+      <path opacity=".35" d="M360 230h20v17h-20z"/>
+      <path opacity=".7" d="M360 247h20v17h-20z"/>
+      <path d="M360 264h20v17h-20z"/>
+    </g>
+    <g text-anchor="middle" fill="#536483">
+      <text x="370" y="312">26</text>
+      <text x="370" y="329">27</text>
+    </g>
+  </g>
+
+  <g transform="translate(430 97)">
+    <text class="bold" fill="#187257" style="font-size:21px">gleb<tspan fill="#536483">@</tspan><tspan fill="#2059b7">github</tspan></text>
+    <text y="23" fill="#536483">─────────────</text>
+  </g>
+  <g transform="translate(430 152)" fill="#202b43">
+    <g class="bold" fill="#2059b7"><text x="0" y="0">Name:</text><text x="0" y="30">School:</text><text x="0" y="60">Focus:</text><text x="0" y="90">Stack:</text><text x="0" y="120">OS:</text><text x="0" y="150">Award:</text></g>
+    <text x="98" y="0">Gleb Bakulev</text>
+    <text x="98" y="30">Letovo</text>
+    <text x="98" y="60">ML &amp; Data Analysis</text>
+    <text x="98" y="90">Python · Mojo</text>
+    <text x="98" y="120">Arch Linux</text>
+    <text x="98" y="150" class="award">DANO 2026 · Diploma I</text>
+  </g>
+  <g transform="translate(430 325)" shape-rendering="crispEdges">
+    <rect x="0" y="0" width="34" height="17" fill="#45526e"/>
+    <rect x="34" y="0" width="34" height="17" fill="#dc6678"/>
+    <rect x="68" y="0" width="34" height="17" fill="#69b88b"/>
+    <rect x="102" y="0" width="34" height="17" fill="#d7a447"/>
+    <rect x="136" y="0" width="34" height="17" fill="#5686df"/>
+    <rect x="170" y="0" width="34" height="17" fill="#9e7bd3"/>
+    <rect x="204" y="0" width="34" height="17" fill="#48acbf"/>
+    <rect x="238" y="0" width="34" height="17" fill="#a6b2cc"/>
+    <rect x="0" y="17" width="34" height="17" fill="#647392"/>
+    <rect x="34" y="17" width="34" height="17" fill="#ff95a3"/>
+    <rect x="68" y="17" width="34" height="17" fill="#9ee5b7"/>
+    <rect x="102" y="17" width="34" height="17" fill="#ffda74"/>
+    <rect x="136" y="17" width="34" height="17" fill="#8bb7ff"/>
+    <rect x="170" y="17" width="34" height="17" fill="#c6a4fb"/>
+    <rect x="204" y="17" width="34" height="17" fill="#85ddea"/>
+    <rect x="238" y="17" width="34" height="17" fill="#dee7f5"/>
+  </g>
+</svg>
