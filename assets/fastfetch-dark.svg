@@ -14,45 +14,86 @@
   <text x="420" y="27" text-anchor="middle" class="small" fill="#94a4c2"><tspan fill="#87b4ff">~</tspan> <tspan fill="#91e4b6">❯</tspan> fastfetch</text>
 
   <defs>
-    <pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse">
-      <path fill="#8faad4" d="M0 0h1v1H0zM2 2h1v1H2z"/>
+    <pattern id="cloth" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path fill="#ffda51" d="M0 0h4v4H0z"/>
+      <path fill="#d7a43b" d="M0 0h2v1H0zM2 2h2v1H2z"/>
     </pattern>
-    <pattern id="weave" width="4" height="4" patternUnits="userSpaceOnUse">
-      <path fill="#ffd260" d="M0 0h2v2H0zM2 2h2v2H2z"/>
+    <pattern id="pixels" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path fill="#accbff" d="M0 0h1v1H0zM2 2h1v1H2z"/>
     </pattern>
+    <pattern id="screen" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path fill="#355796" d="M0 0h2v2H0zM2 2h2v2H2z"/>
+    </pattern>
+    <linearGradient id="plastic" x2="1" y2="1">
+      <stop stop-color="#e1edff"/><stop offset=".28" stop-color="#9cb9e8"/>
+      <stop offset=".58" stop-color="#e1edff"/><stop offset="1" stop-color="#9cb9e8"/>
+    </linearGradient>
+    <linearGradient id="metal">
+      <stop stop-color="#8d9bb2"/><stop offset=".24" stop-color="#fbf9e8"/>
+      <stop offset=".58" stop-color="#c1cbe0"/><stop offset="1" stop-color="#8391ab"/>
+    </linearGradient>
+    <clipPath id="card"><rect x="-154" y="33" width="308" height="194" rx="9"/></clipPath>
+    <clipPath id="terminal"><path d="M1 43h838v340H1z"/></clipPath>
   </defs>
-  <g class="art" stroke-width="1.5" fill="none">
-    <path stroke="#7cacf8" d="M173 43v61h74V43M176 43v58h68V43"/>
-    <path fill="url(#weave)" d="M180 43h60v52h-60z"/>
-    <path fill="#ffd260" d="M190 43h40v52h-40z" opacity=".55"/>
-    <path fill="#ffd260" d="M200 43h20v52h-20z"/>
-    <path stroke="#8faad4" d="M25 188l25-51h145m30 0h145l25 51M195 154h-25q-5 0-5 5v7q0 5 5 5h80q5 0 5-5v-7q0-5-5-5h-25"/>
-    <g stroke="#cee2ff">
-      <path d="M205 103v17m10-17v17M195 171v-46q0-5 5-5h20q5 0 5 5v46z"/>
-      <circle cx="125" cy="154" r="3.5"/>
-      <circle cx="295" cy="154" r="3.5"/>
+  <g class="art" clip-path="url(#terminal)">
+    <!-- Woven lanyard and swivel -->
+    <path fill="#1b387b" stroke="#5276b4" d="M186 78l30-56h53l-45 61z"/>
+    <path fill="url(#cloth)" d="M194 76l28-54h39l-41 57z"/>
+    <path fill="#173476" stroke="#6082bf" d="M139 25h58l30 50-42 8z"/>
+    <path fill="url(#cloth)" d="M146 25h44l32 51-34 5z"/>
+    <path stroke="#233f7d" stroke-width="2" d="M157 31l36 49m-11-51 35 48"/>
+    <g transform="translate(218 110) rotate(7)">
+      <path d="M-161 242h322q8 0 8-8V27l-53-51h-232l-53 51v207q0 8 8 8Z" fill="#708dc0" fill-opacity=".18" stroke="#9cb9e8" stroke-width="2"/>
+      <path d="M-166 130V29l52-50h228l52 50v195m-314 15h307" fill="none" stroke="url(#plastic)" stroke-width="1.4"/>
+      <path d="M-166 26h332l-7 22h-318Z" fill="#e1edff" opacity=".13"/>
+      <g fill="#101521" stroke="url(#plastic)" stroke-width="2.5">
+        <circle cx="-65" r="7"/><circle cx="65" r="7"/>
+        <rect x="-26" y="-6" width="52" height="12" rx="6"/>
+      </g>
+      <rect x="-160" y="23" width="320" height="211" rx="12" fill="#708dc0" fill-opacity=".25" stroke="#9cb9e8"/>
+      <g clip-path="url(#card)">
+        <path fill="#233e7b" d="M-154 33h308v194h-308z"/>
+        <path fill="url(#pixels)" opacity=".32" d="M-154 33h259v194h-259z"/>
+        <path fill="#e1e8f4" d="M104 33h50v194h-50z"/>
+        <path fill="#182f60" d="M-154 220h258v7h-258z"/>
+        <path fill="#fbfdff" opacity=".4" d="M-154 220h308v7h-308z"/>
+      </g>
+      <rect x="-154" y="33" width="308" height="194" rx="9" fill="none" stroke="url(#plastic)" stroke-width="1.5"/>
+      <!-- Letovo shield -->
+      <g fill="none" stroke="#f1f6ff" stroke-width="2.2" stroke-linejoin="round" transform="translate(-139 48)">
+        <path d="M0 24V0h25v24l-12.5 8L5 27M0 13l12.5-7L25 13M0 24l12.5-7 12.5 7"/>
+        <path d="M0 17l12.5-7L25 17M0 21l12.5-7L25 21" stroke-width="1.2"/>
+      </g>
+      <g fill="#f5f8ff" class="bold">
+        <text x="-105" y="60" style="font-size:14px;letter-spacing:1px">ШКОЛА</text>
+        <text x="-105" y="77" style="font-size:16px">ЛЕТОВО</text>
+        <text x="-139" y="121" style="font-size:19px">Бакулев</text>
+        <text x="-139" y="143" style="font-size:19px">Глеб</text>
+      </g>
+      <text x="-139" y="166" fill="#d0e0ff">Bakulev Gleb</text>
+      <text x="-139" y="203" fill="#ffdc67" class="bold" style="font-size:15px">@Gleb-fd</text>
+      <!-- Terminal avatar -->
+      <rect x="-2" y="47" width="94" height="98" rx="2" fill="#c5d8f2"/>
+      <path fill="url(#screen)" opacity=".55" d="M-2 47h94v98H-2z"/>
+      <path fill="#193364" d="M13 71h8v6h7v6h7v6h7v9h-7v6h-7v6h-7v6h-8v-9h7v-6h7v-6h6v-3h-6v-6h-7v-6h-7zM45 110h30v7H45z"/>
+      <g stroke="#475676" fill="none" stroke-width="3.5">
+        <path d="M121 56a7.5 7.5 0 0 1 15 0m-15 4q5 5 15 0q-1 10-14 15"/>
+        <path d="M112 199h34" stroke-width="1.4"/>
+      </g>
+      <g text-anchor="middle" fill="#384969" class="bold">
+        <text x="129" y="195" style="font-size:14px">2026</text>
+        <text x="129" y="214" style="font-size:14px">2027</text>
+      </g>
+      <path d="M-161 32q1-9 11-9H58m70 0h22q10 0 10 9v26M-165 171v56q0 12 10 12h48" stroke="#e1edff" stroke-width="1.6" fill="none" opacity=".75"/>
+      <g stroke-linecap="round" fill="none">
+        <path d="M-10-34v20A17 17 0 0 0 8 2q8 0 11-5" stroke="#475569" stroke-width="8"/>
+        <path d="M-10-34v20A17 17 0 0 0 8 2q8 0 11-5M18-15Q16-27 5-30l-12-3" stroke="url(#metal)" stroke-width="6"/>
+        <path d="M19-3l-1-12" stroke="#b3bdd3" stroke-width="4"/>
+        <path d="M-12-21q-1 19 15 21" stroke="#fffde9" stroke-width="1.5"/>
+      </g>
     </g>
-    <path stroke="#87b4ff" d="M25 188h370v170H25zM345 188v170"/>
-    <path fill="#78dce9" fill-rule="evenodd" d="M50 210h10v5h10v-5h10v39H50zM55 221v17h20v-17z"/>
-    <text x="100" y="227" fill="#78dce9">ШКОЛА ЛЕТОВО</text>
-    <g class="bold" fill="#e0e7f5">
-      <text x="50" y="278">GLEB</text>
-      <text x="50" y="295">BAKULEV</text>
-    </g>
-    <path fill="#ffd260" d="M50 315h70v9H50z"/>
-    <rect x="235" y="239" width="80" height="68" stroke="#78dce9"/>
-    <path fill="url(#dots)" fill-rule="evenodd" d="M240 248h70v50h-70zM255 264v18h40v-18z"/>
-    <path stroke="#ffd260" stroke-width="2" d="M265 269l8 4-8 4m11 2h10"/>
-    <path fill="url(#dots)" d="M360 213h20v51h-20z"/>
-    <g fill="#87b4ff">
-      <path opacity=".35" d="M360 230h20v17h-20z"/>
-      <path opacity=".7" d="M360 247h20v17h-20z"/>
-      <path d="M360 264h20v17h-20z"/>
-    </g>
-    <g text-anchor="middle" fill="#94a4c2">
-      <text x="370" y="312">26</text>
-      <text x="370" y="329">27</text>
-    </g>
+    <path fill="url(#metal)" stroke="#57627b" d="M182 74l44-4 1 10-15 5-1 5-10 1-1-5-17-2Z"/>
+    <path d="M185 77l37-3" stroke="#fff" stroke-width="1.5"/>
   </g>
 
   <g transform="translate(430 97)">
